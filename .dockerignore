@@ -1,0 +1,4 @@
+*
+!requirements.txt
+!seed_db.py
+!train_and_predict.py

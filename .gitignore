@@ -1,0 +1,8 @@
+.venv/
+.env
+__pycache__/
+data/*.csv
+teslim/
+teslim-compose/
+arsiv/
+Video-Cekim-Kilavuzu.txt
